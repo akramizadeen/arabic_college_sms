@@ -1,5 +1,7 @@
+require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
+const connectDB = require('./config/db');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -16,10 +18,13 @@ app.use((req, res, next) => {
 
 app.use(express.json());
 
-// Sample route
+// routes
 app.get('/', (req, res) => {
   res.send('Hello from the backend!');
 });
+
+// db connection
+connectDB();
 
 // Start the server
 app.listen(PORT, () => {
