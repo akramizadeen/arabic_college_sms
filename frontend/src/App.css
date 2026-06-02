@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.side-menu-link {
+    @apply text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-lg font-medium w-full hover:bg-gray-200;
+}
