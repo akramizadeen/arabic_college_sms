@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors({
-    origin: 'http://localhost:5173', // Adjust this to match your frontend URL
+    origin: 'http://localhost:5173', // Frontend URL
 }));
 
 app.use((req, res, next) => {
